@@ -47,7 +47,7 @@ You do not need to buy a book, finish a book, or attend every week. Every meetin
 | First book       | _Psycho-Cybernetics_ by Maxwell Maltz (confirmed)                                                                            |
 | How to RSVP      | [Join the Mailing list](https://docs.google.com/forms/d/e/1FAIpQLSdglSuFA3zItOqpWlkHG4KvIQv3MIOg7wCXLlZpdqsGRugtmw/viewform) |
 
-| Invite a Friend | You can share the event on [Facebook](https://www.facebook.com/share/19x3EN5XTY/) and [Eventbrite](https://www.eventbrite.com/e/scrubjay-collective-books-conversation-good-company-tickets-2005061456792) |
+| Invite a Friend | You can share the event on [Facebook](https://www.facebook.com/share/19x3EN5XTY/) and [Eventbrite](https://www.eventbrite.com/e/scrubjay-collective-books-conversation-good-company-tickets-2005061456792?aff=oddtdtcreator) |
 
 ## Find your way around
 
