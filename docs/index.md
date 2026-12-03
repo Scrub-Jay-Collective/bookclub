@@ -12,7 +12,7 @@ A weekly ideas club: we read a little, talk a lot, and help each other see new p
 
 ## Next meeting
 
-**Wednesday, December 2 · 6–8 PM EST**
+**<span class="next-date">Wednesday, December 9, 2026</span> · 6–8 PM EST**
 
 **Java Kava Cafe** · [13601 66th St N, Largo, FL 33771](https://www.google.com/maps/search/?api=1&query=Java+Kava+Cafe+13601+66th+St+N+Largo+FL+33771)
 
@@ -30,7 +30,7 @@ You do not need to buy a book, finish a book, or attend every week. Every meetin
 
 | Item             | Working plan                                                                                                                 |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| First meeting    | Wednesday, December 2, 2026, at Java Kava Cafe (Largo), 6–8 PM EST                                                           |
+| Next meeting     | <span class="next-date">Wednesday, December 9, 2026</span> at Java Kava Cafe (Largo), 6–8 PM EST; moves to the following Wednesday after each meeting ends |
 | Every week       | Wednesdays, 6–8 PM EST (Locations may vary)                                                                                  |
 | Once a month     | We'd like to meet at a library one Wednesday each month (Location pending)                                                   |
 | Other Wednesdays | Comfortable venues that rotate as needed; The Book Rescuers, Barnes & Nobles are candidates                                  |
@@ -47,3 +47,5 @@ You do not need to buy a book, finish a book, or attend every week. Every meetin
 - [Join us](join.md): how to find the next meeting and what the places are like.
 - [Recaps](recaps/index.md): short notes from past meetings, shared only after a privacy check.
 - [How this guide stays current](contributing.md): how changes are suggested, reviewed and recorded.
+
+<script src="{{ '/assets/next-meeting.js' | relative_url }}"></script>

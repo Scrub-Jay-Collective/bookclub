@@ -55,8 +55,9 @@ PAGES.forEach((page, p) => {
   for (const raw of lines) {
     // Site-only HTML wrappers (the home page's Next meeting box) have no place in the Word file;
     // the Liquid repo URL becomes the real one.
-    const line = raw.trimEnd().replaceAll("{{ site.github.repository_url }}", REPO_URL);
-    if (/^<\/?div/.test(line)) continue;
+    // The rolling next-meeting date is a span the site fills in with JavaScript; the Word file keeps the plain text.
+    const line = raw.trimEnd().replaceAll("{{ site.github.repository_url }}", REPO_URL).replace(/<\/?span[^>]*>/g, "");
+    if (/^<\/?(div|script)/.test(line)) continue;
     if (line.startsWith("|")) {
       const cells = line.split("|").slice(1, -1).map((c) => c.trim());
       if (!cells.every((c) => /^:?-+:?$/.test(c))) rows.push(cells);
