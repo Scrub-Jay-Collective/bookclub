@@ -18,7 +18,17 @@ A weekly ideas club: we read a little, talk a lot, and help each other see new p
 
 **Reading:** _Psycho-Cybernetics_ by Maxwell Maltz · [Free ways to read it](books.md)
 
-**New here?** [Tell us about yourself](https://docs.google.com/forms/d/e/1FAIpQLSdglSuFA3zItOqpWlkHG4KvIQv3MIOg7wCXLlZpdqsGRugtmw/viewform) · [What to expect](join.md) · [Suggest a book or a change]({{ site.github.repository_url }}/issues/new/choose)
+**Have a book idea or a change?** [Suggest it on GitHub]({{ site.github.repository_url }}/issues/new/choose)
+
+</div>
+
+<div class="newcomer" markdown="1">
+
+## New to the club?
+
+Tell us a little about yourself and a founder will say hello before your first Wednesday. Only the founders see your answers.
+
+**[Fill in the short newcomer form](https://docs.google.com/forms/d/e/1FAIpQLSdglSuFA3zItOqpWlkHG4KvIQv3MIOg7wCXLlZpdqsGRugtmw/viewform)** · or [read what to expect first](join.md)
 
 </div>
 
