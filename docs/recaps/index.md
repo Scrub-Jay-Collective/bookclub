@@ -13,7 +13,7 @@ Recaps are never shown publicly until someone has reviewed them for personal inf
 
 ## Published recaps
 
-No meetings yet. The first recap will follow the December 2, 2026 launch.
+No meetings yet. The first recap will follow the first meeting.
 
 ## Recap template
 
