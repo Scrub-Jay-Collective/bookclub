@@ -28,7 +28,7 @@ A weekly ideas club: we read a little, talk a lot, and help each other see new p
 
 Tell us a little about yourself and a founder will say hello before your first Wednesday. Only the founders see your answers.
 
-**[Fill in the short newcomer form](https://docs.google.com/forms/d/e/1FAIpQLSdglSuFA3zItOqpWlkHG4KvIQv3MIOg7wCXLlZpdqsGRugtmw/viewform)** · or [read what to expect first](join.md)
+**[Fill in the short newcomer form](https://docs.google.com/forms/d/e/1FAIpQLSeJfWaijQJoExetV3d9HZ16qxK8-jUz0DeM56Sc8dPitMfsBQ/viewform)** · or [read what to expect first](join.md)
 
 </div>
 
@@ -45,7 +45,7 @@ You do not need to buy a book, finish a book, or attend every week. Every meetin
 | Once a month     | We'd like to meet at a library one Wednesday each month (Location pending)                                                   |
 | Other Wednesdays | Comfortable venues that rotate as needed; The Book Rescuers, Barnes & Nobles are candidates                                  |
 | First book       | _Psycho-Cybernetics_ by Maxwell Maltz (confirmed)                                                                            |
-| How to RSVP      | [Join the Mailing list](https://docs.google.com/forms/d/e/1FAIpQLSdglSuFA3zItOqpWlkHG4KvIQv3MIOg7wCXLlZpdqsGRugtmw/viewform) |
+| How to RSVP      | [Join the Mailing list](https://docs.google.com/forms/d/e/1FAIpQLSeJfWaijQJoExetV3d9HZ16qxK8-jUz0DeM56Sc8dPitMfsBQ/viewform) |
 
 | Invite a Friend | You can share the event on [Facebook](https://www.facebook.com/share/19x3EN5XTY/) and [Eventbrite](https://www.eventbrite.com/e/scrubjay-collective-books-conversation-good-company-tickets-2005061456792?aff=oddtdtcreator) |
 
