@@ -5,7 +5,7 @@ order: 3
 
 # Books
 
-## First discussion
+## First Discussion
 
 Our first book is _Psycho-Cybernetics_ by Maxwell Maltz. Our suggested reference is the 2015 updated edition, ISBN 9780399176135. Other editions are welcome—we’ll refer to chapters and topics alongside page numbers so everyone can follow along.
 
@@ -13,7 +13,7 @@ We’ll begin with a question: “What direction would you choose if you did not
 
 No prior reading is required.
 
-## Reading without buying
+## Reading Without Buying
 
 You don’t need to buy a book to participate. We’re working to make print, ebook, audiobook, and accessible options available through lending copies and authorized borrowing or sharing resources.
 
@@ -23,7 +23,7 @@ We’ll share access options as they’re confirmed. If you have a copy you’d 
 - [Publisher page and reading sample](https://www.penguinrandomhouse.com/books/318795/psycho-cybernetics-by-maxwell-maltz-md-fics/)
 - [Amazon search for the proposed edition](https://link.amazon/B07KYN5as)
 
-## Affordable and donated copies
+## Affordable and Donated Copies
 
 We’re working to build a small lending collection through donated and sponsored books, and we’ll share affordable options as we find them.
 
@@ -31,7 +31,7 @@ Have a copy to lend or donate, or know someone who could help? Let an organizer 
 
 For borrowed copies, we’ll keep a simple lending record and agree on a return date so others can enjoy them too.
 
-## How books are chosen
+## How Books Are Chosen
 
 - Organizers curate a book schedule around connected themes. Each book builds on, deepens, or thoughtfully challenges ideas from the previous one. This gives our conversations continuity while keeping every meeting accessible on its own.
 - Some months, participants may be invited to choose between two books selected by the organizers. Both will connect with the themes we’re exploring. We’ll announce the selection and where it fits in the schedule.
@@ -39,7 +39,7 @@ For borrowed copies, we’ll keep a simple lending record and agree on a return 
 
 **Under consideration:** Alternating between two connected books on Wednesdays, with each week’s title announced in advance. This approach is still being explored. As always, no prior reading is required.
 
-## Book suggestions
+## Book Suggestions
 
 These are discussion candidates, not an adopted reading schedule. Organizers will set the sequence; _Psycho-Cybernetics_ is the confirmed first book. Joe Dispenza’s books are suggestions only. The likely second title is _Breaking the Habit of Being Yourself_; the intended title is still to be confirmed.
 

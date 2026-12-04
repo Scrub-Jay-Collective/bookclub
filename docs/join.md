@@ -1,11 +1,11 @@
 ---
-title: Join us
+title: Join Us
 order: 4
 ---
 
-# Join us
+# Join Us
 
-## Finding the next meeting
+## Finding the Next Meeting
 
 Check our Eventbrite listing for the date, time, confirmed location, and discussion topic. We’ll include free reading or borrowing options as they become available. Meeting details are also shared through Facebook and by text.
 
@@ -19,18 +19,18 @@ No purchase, prior reading, or homework is required. The next meeting is <span c
 
 <script src="{{ '/assets/next-meeting.js' | relative_url }}"></script>
 
-## Comfortable spaces for visitors
+## Comfortable Spaces for Visitors
 
 We look for welcoming spaces where you can comfortably settle in, hear others, and join the conversation. Open, spacious settings are our preference, though smaller spaces can work well too. Seating, ease of access, and room to move all matter.
 
 As the club grows, we’ll explore different locations, with a goal of meeting at a library once a month. We don’t have a permanent home yet, so check each event listing for the confirmed venue before heading out.
 
-## In person first, with optional equipment
+## In Person first, with Optional Equipment
 
 - Our meetings are in person. We may explore virtual participation later; for now, Discord is a place to stay connected and share resources between meetings.
 - When available, we may use a projector to share passages, questions, or images. Equipment is optional—the conversation carries on with or without it.
 
-## Spreading the word
+## Spreading the Word
 
 Know someone who would enjoy books, conversation, and good company? Invite them to join us on a Wednesday.
 
