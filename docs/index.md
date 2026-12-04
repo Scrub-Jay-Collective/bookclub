@@ -26,7 +26,7 @@ A weekly ideas club: we read a little, talk a lot, and help each other see new p
 
 ## New to the club?
 
-Tell us a little about yourself and a founder will say hello before your first Wednesday. Only the founders see your answers.
+Tell us a little about yourself and an organizer will say hello before your first Wednesday. Only the founders see your answers.
 
 **[Fill in the short newcomer form](https://docs.google.com/forms/d/e/1FAIpQLSeJfWaijQJoExetV3d9HZ16qxK8-jUz0DeM56Sc8dPitMfsBQ/viewform)** · or [read what to expect first](join.md)
 
