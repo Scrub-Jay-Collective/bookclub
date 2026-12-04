@@ -4,6 +4,8 @@ layout: home
 order: 0
 ---
 
+<p class="site-banner"><img src="{{ '/assets/scrubjay-logo.png' | relative_url }}" alt="Scrubjay Collective logo" width="220"></p>
+
 # Scrubjay Collective: Books, Conversation & Good Company
 
 A weekly ideas club: we read a little, talk a lot, and help each other see new possibilities.
