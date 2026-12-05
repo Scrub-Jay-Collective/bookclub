@@ -13,7 +13,7 @@ RSVP if you can—it helps us plan. Every meeting stands on its own, so you’re
 
 Meetings go ahead even with a small turnout. If an emergency requires a change, we’ll update the listing.
 
-New to the club? Fill in the short [newcomer form](https://docs.google.com/forms/d/e/1FAIpQLSeJfWaijQJoExetV3d9HZ16qxK8-jUz0DeM56Sc8dPitMfsBQ/viewform) and an organizer will say hello before your first Wednesday. Only the founders see your answers.
+New to the club? Fill in the short [newcomer form](https://docs.google.com/forms/d/e/1FAIpQLSeJfWaijQJoExetV3d9HZ16qxK8-jUz0DeM56Sc8dPitMfsBQ/viewform) and an organizer will say hello before your first Wednesday. Only the organizers see your answers.
 
 No purchase, prior reading, or homework is required. The next meeting is <span class="next-date">Wednesday, December 9, 2026</span> at Java Kava Cafe, 13601 66th St N in Largo. It moves to the following Wednesday after each meeting ends. Java Kava was confirmed for December 2; later Wednesdays are not yet confirmed.
 

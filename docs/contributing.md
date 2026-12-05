@@ -7,13 +7,13 @@ order: 6
 
 ## Where the club’s information lives
 
-GitHub is the public-facing version of the club information. The founders’ shared Google Doc is our internal working record for suggestions, notes, decisions, and revision history. Accepted changes are incorporated there, and information relevant to visitors is reflected here on GitHub. A spreadsheet or public suggestion feature may be considered later.
+GitHub is the public-facing version of the club information. The organizers’ shared Google Doc is our internal working record for suggestions, notes, decisions, and revision history. Accepted changes are incorporated there, and information relevant to visitors is reflected here on GitHub. A spreadsheet or public suggestion feature may be considered later.
 
 Update this guide from submitted notes and minutes. Preserve decisions and recaps, distinguish proposals from confirmed plans, and log revisions. Record agreed task owners and dates in the shared working record; return the revised guide with each update.
 
 ## Version control with Git
 
-The Guide’s text lives in a Git repository on GitHub. Every change is saved with who made it, when and why, and any two versions can be compared. A suggested edit becomes a pull request that the other founders review and accept, so the history doubles as the edit log. Small lists (books, actions, meeting dates) can live in the repository as tables; tasks fit GitHub Issues. For now, suggestions and reviews stay in the shared Google Doc. Anyone can also suggest a change or a book through the [suggestion forms]({{ site.github.repository_url }}/issues/new/choose) on GitHub (a free GitHub account is needed); the founders review those alongside the Doc. Pull requests remain an option for later.
+The Guide’s text lives in a Git repository on GitHub. Every change is saved with who made it, when and why, and any two versions can be compared. A suggested edit becomes a pull request that the other organizers review and accept, so the history doubles as the edit log. Small lists (books, actions, meeting dates) can live in the repository as tables; tasks fit GitHub Issues. For now, suggestions and reviews stay in the shared Google Doc. Anyone can also suggest a change or a book through the [suggestion forms]({{ site.github.repository_url }}/issues/new/choose) on GitHub (a free GitHub account is needed); the organizers review those alongside the Doc. Pull requests remain an option for later.
 
 ## A site anyone can use
 

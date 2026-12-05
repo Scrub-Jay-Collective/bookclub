@@ -24,7 +24,7 @@ A weekly ideas club: we read a little, talk a lot, and help each other see new p
 
 **Reading:** _Psycho-Cybernetics_ by Maxwell Maltz · [Free ways to read it](books.md)
 
-**Have a book idea or a change?** [Suggest it on GitHub]({{ site.github.repository_url }}/issues/new/choose)
+**Have a book idea or a change?** [Suggest it here](https://forms.gle/x3fHqtmLGi5aPvX4A)
 
 </div>
 
@@ -32,7 +32,7 @@ A weekly ideas club: we read a little, talk a lot, and help each other see new p
 
 ## New to the Club?
 
-Tell us a little about yourself and an organizer will say hello before your first Wednesday. Only the founders see your answers.
+Tell us a little about yourself and an organizer will say hello before your first Wednesday. Only the organizers see your answers.
 
 **[Fill in the short newcomer form](https://docs.google.com/forms/d/e/1FAIpQLSeJfWaijQJoExetV3d9HZ16qxK8-jUz0DeM56Sc8dPitMfsBQ/viewform)** · or [read what to expect first](join.md)
 

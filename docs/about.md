@@ -23,7 +23,7 @@ Share an example, ask a question, or simply listen. There’s no pressure to con
 
 ## Rules That Keep the Club Going
 
-- The meeting does not depend on a founder, a particular facilitator, a turnout target, or everyone owning the book.
+- The meeting does not depend on an organizer, a particular facilitator, a turnout target, or everyone owning the book.
 - If only one person attends, that person can read, take notes, and record the session. It still counts. Anyone is encouraged to keep the practice going independently; there is no homework obligation.
 - Any idea or decision that would derail a meeting is automatically vetoed. Apply this reasonably: natural disasters, emergencies, and unsafe conditions can interrupt the plan. Nobody is expected to travel, meet, or complete reading in those circumstances.
 - Missing a week creates no catch-up obligation. New and returning people can join the current conversation.
