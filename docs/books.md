@@ -39,6 +39,14 @@ For borrowed copies, we’ll keep a simple lending record and agree on a return 
 
 **Under consideration:** Alternating between two connected books on Wednesdays, with each week’s title announced in advance. This approach is still being explored. As always, no prior reading is required.
 
+## Suggest a Book
+
+Send us a title with the [book ideas form](https://forms.gle/x3fHqtmLGi5aPvX4A). Only the book title is required; add the author and why it's worth reading if you like.
+
+**Suggested since the first meeting**
+
+- _Atomic Habits_ by James Clear, suggested after the December 2 conversation. It is a suggestion only, not a schedule change.
+
 ## Book Suggestions
 
 These are discussion candidates, not an adopted reading schedule. Organizers will set the sequence; _Psycho-Cybernetics_ is the confirmed first book. Joe Dispenza’s books are suggestions only. The likely second title is _Breaking the Habit of Being Yourself_; the intended title is still to be confirmed.
