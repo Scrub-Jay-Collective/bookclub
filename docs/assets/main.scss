@@ -18,6 +18,9 @@
   .next-meeting { font-size: 1.1rem; padding: 0.75rem 1rem 0.25rem; h2 { font-size: 1.5rem; } }
 }
 
+// The home page's own "Home" page heading sits above the header band; hide it there (the nav still says Home).
+.home .page-heading { display: none; }
+
 // Home page header band, styled like the newcomer Google Form header: cream card, logo left, blue title, amber tagline, orange base.
 .site-banner {
   display: flex;
