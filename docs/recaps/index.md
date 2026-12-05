@@ -13,9 +13,13 @@ Recaps are never shown publicly until someone has reviewed them for personal inf
 
 ## Published Recaps
 
+<div class="recap-meeting" markdown="1">
+
 ### December 2, 2026 — Self-Image and Possibility
 
 Our first meeting explored the opening sections of _Psycho-Cybernetics_ by Maxwell Maltz. We discussed how the way we see ourselves can influence the opportunities we pursue, the relationships we build, and the actions we take.
+
+</div>
 
 #### Ideas We Explored
 
