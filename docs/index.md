@@ -7,7 +7,7 @@ order: 0
 <div class="site-banner">
   <img src="{{ '/assets/scrubjay-logo.png' | relative_url }}" alt="Scrubjay Collective logo">
   <div>
-    <p class="site-banner-title">Scrubjay Collective</p>
+    <p class="site-banner-title">Scrub-Jay Book Club</p>
     <p class="site-banner-tag">Books, conversation and good company</p>
   </div>
 </div>
