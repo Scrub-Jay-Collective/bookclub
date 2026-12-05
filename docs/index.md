@@ -7,12 +7,10 @@ order: 0
 <div class="site-banner">
   <img src="{{ '/assets/scrubjay-logo.png' | relative_url }}" alt="Scrubjay Collective logo">
   <div>
-    <p class="site-banner-title">Scrub-Jay Book Club</p>
+    <h1 class="site-banner-title">Scrub-Jay Book Club</h1>
     <p class="site-banner-tag">Books, conversation and good company</p>
   </div>
 </div>
-
-# Scrubjay Collective: Books, Conversation & Good Company
 
 A weekly ideas club: we read a little, talk a lot, and help each other see new possibilities.
 
