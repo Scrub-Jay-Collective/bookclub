@@ -4,7 +4,13 @@ layout: home
 order: 0
 ---
 
-<p class="site-banner"><img src="{{ '/assets/scrubjay-logo.png' | relative_url }}" alt="Scrubjay Collective logo" width="220"></p>
+<div class="site-banner">
+  <img src="{{ '/assets/scrubjay-logo.png' | relative_url }}" alt="Scrubjay Collective logo">
+  <div>
+    <p class="site-banner-title">Scrubjay Collective</p>
+    <p class="site-banner-tag">Books, conversation and good company</p>
+  </div>
+</div>
 
 # Scrubjay Collective: Books, Conversation & Good Company
 
