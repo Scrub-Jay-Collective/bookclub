@@ -10,3 +10,16 @@ header_pages:
   - recaps/index.md
 minima:
   skin: auto
+
+url: "https://scrub-jay-collective.github.io"
+baseurl: "/bookclub"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/scrub-jay-social-v1.0.png
+        width: 1920
+        height: 1080
+        alt: "Scrub-Jay Collective — Books, Conversation & Good Company"
