@@ -1,5 +1,5 @@
 ---
-title: Scrub-Jay Collective | Home
+title: Scrub-Jay Collective
 layout: home
 order: 0
 ---
