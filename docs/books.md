@@ -43,25 +43,30 @@ For borrowed copies, we’ll keep a simple lending record and agree on a return 
 
 Send us a title with the [book ideas form](https://forms.gle/x3fHqtmLGi5aPvX4A). Only the book title is required; add the author and why it's worth reading if you like.
 
-**Suggested since the first meeting**
+**Suggested Since the First Meeting**
 
-- _Atomic Habits_ by James Clear, suggested after the December 2 conversation. It is a suggestion only, not a schedule change.
+- _Atomic Habits_ by James Clear — suggested after the December 2 conversation.
+- _Incognito: The Secret Lives of the Brain_ by David Eagleman — brought up during the December 9 conversation about unconscious mental processes.
+
+These are suggestions, not confirmed changes to the reading schedule.
 
 ## Book Suggestions
 
-These are discussion candidates, not an adopted reading schedule. Organizers will set the sequence; _Psycho-Cybernetics_ is the confirmed first book. Joe Dispenza’s books are suggestions only. The likely second title is _Breaking the Habit of Being Yourself_; the intended title is still to be confirmed.
+These are discussion candidates, not an adopted reading schedule. Organizers will set the sequence; _Psycho-Cybernetics_ is our confirmed first book. Suggestions from our meetings are added below.
 
-| ID  | Title                                                                                                                                            | Author           | Status                               |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------- | ------------------------------------ |
-| B01 | Psycho-Cybernetics                                                                                                                               | Maxwell Maltz    | First book (confirmed)               |
-| B02 | As a Man Thinketh                                                                                                                                | James Allen      | Candidate                            |
-| B03 | Man’s Search for Meaning                                                                                                                         | Viktor Frankl    | Candidate                            |
-| B04 | Feeling Is the Secret                                                                                                                            | Neville Goddard  | Candidate                            |
-| B05 | Letting Go                                                                                                                                       | David R. Hawkins | Candidate                            |
-| B06 | The Wisdom of Insecurity                                                                                                                         | Alan Watts       | Candidate                            |
-| B07 | Change Your Thoughts—Change Your Life                                                                                                            | Wayne Dyer       | Candidate                            |
-| B08 | The Four Agreements                                                                                                                              | don Miguel Ruiz  | Candidate                            |
-| B09 | [Becoming Supernatural](https://www.penguinrandomhouse.com/books/598767/becoming-supernatural-by-dr-joe-dispenza/)                               | Joe Dispenza     | Candidate                            |
-| B10 | [Breaking the Habit of Being Yourself](https://www.penguinrandomhouse.com/books/603255/breaking-the-habit-of-being-yourself-by-dr-joe-dispenza/) | Joe Dispenza     | Candidate; intended title to confirm |
-| B11 | The Autobiography of Gucci Mane                                                                                                                  | Gucci Mane       | Candidate (member suggestion)        |
-| B12 | The Tao of Wu                                                                                                                                    | The RZA          | Candidate (member suggestion)        |
+| ID  | Title                                                                                                                                            | Author           | Status                                |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------- | ------------------------------------- |
+| B01 | Psycho-Cybernetics                                                                                                                               | Maxwell Maltz    | First book (confirmed)                |
+| B02 | As a Man Thinketh                                                                                                                                | James Allen      | Candidate                             |
+| B03 | Man’s Search for Meaning                                                                                                                         | Viktor Frankl    | Candidate                             |
+| B04 | Feeling Is the Secret                                                                                                                            | Neville Goddard  | Candidate                             |
+| B05 | Letting Go                                                                                                                                       | David R. Hawkins | Candidate                             |
+| B06 | The Wisdom of Insecurity                                                                                                                         | Alan Watts       | Candidate                             |
+| B07 | Change Your Thoughts—Change Your Life                                                                                                            | Wayne Dyer       | Candidate                             |
+| B08 | The Four Agreements                                                                                                                              | don Miguel Ruiz  | Candidate                             |
+| B09 | [Becoming Supernatural](https://www.penguinrandomhouse.com/books/598767/becoming-supernatural-by-dr-joe-dispenza/)                               | Joe Dispenza     | Candidate                             |
+| B10 | [Breaking the Habit of Being Yourself](https://www.penguinrandomhouse.com/books/603255/breaking-the-habit-of-being-yourself-by-dr-joe-dispenza/) | Joe Dispenza     | Candidate; intended title to confirm  |
+| B11 | The Autobiography of Gucci Mane                                                                                                                  | Gucci Mane       | Candidate (member suggestion)         |
+| B12 | The Tao of Wu                                                                                                                                    | The RZA          | Candidate (member suggestion)         |
+| B13 | Atomic Habits                                                                                                                                    | James Clear      | Candidate; suggested December 2, 2026 |
+| B14 | Incognito: The Secret Lives of the Brain                                                                                                         | David Eagleman   | Candidate; mentioned December 9, 2026 |

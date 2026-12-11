@@ -15,6 +15,61 @@ Recaps are never shown publicly until someone has reviewed them for personal inf
 
 <div class="recap-meeting" markdown="1">
 
+### December 9, 2026 — Self-Image, Familiar Patterns, and Learning
+
+We finished Chapter One of _Psycho-Cybernetics_ by Maxwell Maltz and discussed its “Key Points to Remember.” The conversation explored how self-image can influence our choices, how familiar patterns can keep us stuck, and what it means to remain open to learning.
+
+</div>
+
+#### Ideas We Explored
+
+- **Self-image and possibility:** We returned to two central ideas in the chapter: Maltz’s proposal that our actions, feelings, and behaviors tend to follow our self-image, and that this self-image can change. We considered how negative beliefs about ourselves might lead us to overlook or avoid opportunities.
+
+- **Appearance and meaning:** We compared the book’s examples of someone born with a feature they dislike and someone whose appearance changed after an accident. Body dysmorphia came up as a related topic, alongside questions about how people experience their appearance and the meaning they attach to it.
+
+- **Compassion for ourselves and others:** The discussion prompted empathy for people struggling with a painful self-image. We considered how understanding another person’s view of themselves might change the way we respond to them.
+
+- **Familiarity and change:** Can a difficult situation feel easier to remain in simply because it is familiar? We explored whether some behaviors described as self-sabotage might involve protecting a sense of comfort or avoiding uncertainty.
+
+- **A willingness to learn:** Having a student mentality means staying open to lessons from unexpected people and experiences—even people we disagree with or would not usually consider teachers. We connected this with the book’s emphasis on learning, practicing, and experiencing.
+
+- **Noticing thought patterns:** We discussed self-deprecation, rumination, and the physical sensations that can accompany distress. One idea was to mentally step back and view a situation from a third-person perspective, creating room to examine a reaction before becoming caught up in it.
+
+- **Where the book’s explanations may fall short:** Some participants questioned whether Maltz’s broad explanations adequately account for trauma and PTSD. Others considered whether the accessible writing simplifies experiences that would need more depth in another setting. We left room to find value in the book while questioning its limits.
+
+#### Questions to Carry Forward
+
+- How can we recognize goals we may be pursuing without consciously choosing them?
+- When does comfort support us, and when does familiarity keep us from moving forward?
+- What opportunities might we approach differently if our self-image changed?
+- How can we examine a negative thought without becoming absorbed in it?
+- What can we learn from someone whose perspective we initially dismiss?
+- How do we distinguish a useful general idea from an explanation that does not fit every person?
+
+#### Threads to Explore Further
+
+Our conversation also branched into several topics we may revisit:
+
+- Historical dueling scars and how the meaning attached to a physical mark can affect its social value. Details about how scars were deliberately aggravated remain a research question.
+- Whether boredom can be experienced as stress.
+- The relationship, if any, between self-deprecation and executive dysfunction.
+- How much information the brain processes outside conscious awareness.
+- Whether beauty is objective, subjective, or shaped by a combination of personal and shared standards.
+
+These were discussion threads, not settled findings.
+
+#### A Book Mentioned
+
+_Incognito: The Secret Lives of the Brain_ by David Eagleman came up during our conversation about unconscious mental processes. It remains a suggestion, not a confirmed addition to the reading schedule.
+
+#### Where We Paused
+
+We completed Chapter One, including the “Key Points to Remember.” Chapter Two is our next starting point.
+
+No homework required. Join the next conversation whether or not you attended this one.
+
+<div class="recap-meeting" markdown="1">
+
 ### December 2, 2026 — Self-Image and Possibility
 
 Our first meeting explored the opening sections of _Psycho-Cybernetics_ by Maxwell Maltz. We discussed how the way we see ourselves can influence the opportunities we pursue, the relationships we build, and the actions we take.

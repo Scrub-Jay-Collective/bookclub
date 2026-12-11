@@ -15,7 +15,7 @@ Meetings go ahead even with a small turnout. If an emergency requires a change, 
 
 New to the club? Fill in the short [newcomer form](https://docs.google.com/forms/d/e/1FAIpQLSeJfWaijQJoExetV3d9HZ16qxK8-jUz0DeM56Sc8dPitMfsBQ/viewform) and an organizer will say hello before your first Wednesday. Only the organizers see your answers.
 
-No purchase, prior reading, or homework is required. The next meeting is <span class="next-date">Wednesday, December 9, 2026</span> at Java Kava Cafe, 13601 66th St N in Largo. It moves to the following Wednesday after each meeting ends. Java Kava was confirmed for December 2; later Wednesdays are not yet confirmed.
+No purchase, prior reading, or homework is required. Our next meeting is <span class="next-date">Wednesday, December 16, 2026</span>. Our current home base is Java Kava Cafe, 13601 66th St N in Largo. Check our [home page]({{ '/' | relative_url }}) for the latest meeting details and confirmed location.
 
 <script src="{{ '/assets/next-meeting.js' | relative_url }}"></script>
 
